@@ -1,3 +1,9 @@
+## 🌐 Live Demo
+
+Explore the deployed application here:
+
+[Virtual Classroom – Live Website](https://virtual-classroom-3avt.netlify.app)
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
